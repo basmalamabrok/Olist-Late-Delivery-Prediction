@@ -1,0 +1,12 @@
+,orders,percent,decision
+carrier date before purchase,165,0.171,Set carrier date to missing
+carrier date after customer delivery,23,0.024,Set carrier date to missing
+customer delivery before purchase,0,0.0,No issue found
+estimated date before purchase date,0,0.0,No issue found
+payment gap > 1 BRL,247,0.256,Retain (legitimate causes possible)
+no matched items,0,0.0,No issue found
+no matched payment,1,0.001,Retain; impute in pipeline
+non-positive total price,0,0.0,No issue found
+negative freight,0,0.0,No issue found
+non-positive total weight,0,0.0,Set to missing
+non-positive total volume,0,0.0,Set to missing
